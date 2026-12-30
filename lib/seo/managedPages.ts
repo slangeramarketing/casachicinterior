@@ -25,6 +25,7 @@ export const MANAGED_PAGES: readonly ManagedPage[] = [
   { route: "/contact", label: "Contact", supportsHeading: true },
   { route: "/services", label: "Services (listing)", supportsHeading: true },
   { route: "/projects", label: "Projects (listing)", supportsHeading: true },
+  { route: "/portfolio", label: "Portfolio (cinematic)", supportsHeading: false },
   { route: "/blogs", label: "Blogs (listing)", supportsHeading: true },
   { route: "/privacy-policy", label: "Privacy Policy", supportsHeading: true },
   { route: "/terms-and-conditions", label: "Terms & Conditions", supportsHeading: true },
